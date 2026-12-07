@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Warm "paper and ink" palette (light). Dark values are in values-night/colors.xml. -->
+    <color name="primary">#7A4B24</color>
+    <color name="on_primary">#FFFFFF</color>
+    <color name="primary_container">#FFDCC1</color>
+    <color name="on_primary_container">#2E1500</color>
+    <color name="secondary">#765847</color>
+    <color name="on_secondary">#FFFFFF</color>
+    <color name="secondary_container">#FFDBC9</color>
+    <color name="on_secondary_container">#2B160A</color>
+    <color name="background">#FFF8F3</color>
+    <color name="on_surface">#221A15</color>
+    <color name="surface_variant">#F4DED3</color>
+    <color name="on_surface_variant">#52443C</color>
+    <color name="outline">#84746A</color>
+    <color name="surface_container_lowest">#FFFFFF</color>
+    <color name="surface_container_low">#FFF1E9</color>
+    <color name="surface_container">#FAEBE2</color>
+    <color name="surface_container_high">#F4E5DC</color>
+    <color name="surface_container_highest">#EEE0D7</color>
+
+    <color name="reader_background">#E6DED5</color>
+    <color name="reader_chrome">#F5FFF8F3</color>
+    <color name="cover_placeholder">#E9D6C8</color>
+    <color name="cover_placeholder_icon">#B89A84</color>
+    <color name="brightness_scrim">#CC000000</color>
+    <color name="launcher_background">#7A4B24</color>
+</resources>

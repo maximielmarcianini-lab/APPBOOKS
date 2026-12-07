@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Open book -->
+    <path
+        android:fillColor="#FFF6E9"
+        android:pathData="M54,42 C47,37 38,36 30,38 L30,72 C38,70 47,71 54,76 Z" />
+    <path
+        android:fillColor="#F3E3CE"
+        android:pathData="M54,42 C61,37 70,36 78,38 L78,72 C70,70 61,71 54,76 Z" />
+    <!-- Text lines -->
+    <path
+        android:pathData="M35,47 C40,46 45,46.5 49,48.5 M35,53 C40,52 45,52.5 49,54.5 M35,59 C40,58 45,58.5 49,60.5 M35,65 C39,64.2 42,64.4 45,65.4 M59,54.5 C63,52.5 68,52 73,53 M59,60.5 C63,58.5 68,58 73,59 M59,66.4 C62,65.2 65,65 68,65.4"
+        android:strokeWidth="1.8"
+        android:strokeColor="#C9A27A"
+        android:strokeLineCap="round" />
+    <!-- Bookmark ribbon -->
+    <path
+        android:fillColor="#E07A3F"
+        android:pathData="M64,38.6 L71,37.6 L71,51 L67.5,48.2 L64,51 Z" />
+</vector>
