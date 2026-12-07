@@ -1,7 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">PDF Reader</string>
-    <string name="open_pdf">Open PDF</string>
-    <string name="empty_message">No PDF open</string>
-    <string name="page_indicator">Page %1$d of %2$d</string>
-    <string name="error_open_pdf">Could not open this PDF</string>
+    <string name="app_name">APPBOOKS</string>
+    <string name="library_title">Mi biblioteca</string>
+    <string name="open_pdf">Abrir PDF</string>
+    <string name="continue_reading">Continuar leyendo</string>
+    <string name="continue_detail">Continuar en la página %1$d de %2$d · %3$d%%</string>
+    <string name="recents">Recientes</string>
+    <string name="recent_detail">Página %1$d de %2$d · %3$d%%</string>
+    <string name="recent_not_started">Sin empezar</string>
+    <string name="empty_title">Tu biblioteca está vacía</string>
+    <string name="empty_message">Abre un libro en PDF y aquí verás tu progreso.</string>
+    <string name="remove_recent_title">Quitar de la biblioteca</string>
+    <string name="remove_recent_message">¿Quitar «%1$s» de la lista? El archivo no se borra.</string>
+    <string name="remove">Quitar</string>
+    <string name="cancel">Cancelar</string>
+    <string name="ok">Aceptar</string>
+    <string name="close">Cerrar</string>
+    <string name="save">Guardar</string>
+    <string name="go">Ir</string>
+    <string name="back">Volver</string>
+    <string name="error_open_pdf">No se pudo abrir este PDF. Puede que se haya movido, borrado o que tenga contraseña.</string>
+    <string name="error_no_picker">No hay ninguna app para elegir archivos en este dispositivo</string>
+
+    <string name="page_indicator">Página %1$d de %2$d (%3$d%%)</string>
+    <string name="slider_label">Pág. %1$d</string>
+    <string name="page_slider">Progreso de lectura</string>
+    <string name="resumed_at_page">Continuando en la página %1$d</string>
+    <string name="goto_page">Ir a página…</string>
+    <string name="goto_hint">Número de página (1–%1$d)</string>
+
+    <string name="night_mode">Modo noche</string>
+    <string name="continuous_scroll">Desplazamiento vertical continuo</string>
+    <string name="orientation">Orientación</string>
+    <string name="orientation_auto">Automática</string>
+    <string name="orientation_portrait">Vertical</string>
+    <string name="orientation_landscape">Horizontal</string>
+    <string name="brightness_value">☀ %1$d%%</string>
+
+    <string name="bookmark_add">Marcar página</string>
+    <string name="bookmark_remove">Quitar marcador</string>
+    <string name="bookmark_add_title">Marcar la página %1$d</string>
+    <string name="bookmark_note_hint">Nota (opcional)</string>
+    <string name="bookmark_added">Página %1$d marcada</string>
+    <string name="bookmark_removed">Marcador de la página %1$d quitado</string>
+    <string name="bookmarks">Marcadores</string>
+    <string name="bookmarks_empty">Todavía no hay marcadores. Toca el icono del marcador para guardar la página actual.</string>
+    <string name="bookmark_item">Página %1$d</string>
+    <string name="bookmark_item_note">Página %1$d · %2$s</string>
+
+    <string name="toc">Índice</string>
+    <string name="toc_loading">Leyendo el índice…</string>
+    <string name="toc_empty">Este PDF no incluye un índice.</string>
+    <string name="toc_item">%1$s%2$s  ·  %3$d</string>
+
+    <string name="search">Buscar</string>
+    <string name="search_hint">Palabra o frase</string>
+    <string name="search_too_short">Escribe al menos 2 letras</string>
+    <string name="searching_for">Buscando «%1$s»</string>
+    <string name="search_preparing">Preparando el texto del libro…</string>
+    <string name="search_progress">Página %1$d de %2$d · %3$d resultados</string>
+    <string name="search_no_results">No se encontró «%1$s».</string>
+    <string name="search_hit">Pág. %1$d: %2$s</string>
+    <plurals name="search_results">
+        <item quantity="one">%1$d resultado para «%2$s»</item>
+        <item quantity="other">%1$d resultados para «%2$s»</item>
+    </plurals>
+    <string name="no_text_layer">Este PDF no tiene texto seleccionable (probablemente es un escaneo), así que no se puede buscar ni leer en voz alta.</string>
+    <string name="text_error">No se pudo leer el texto de este PDF</string>
+
+    <string name="read_aloud">Leer en voz alta</string>
+    <string name="read_aloud_stop">Detener lectura en voz alta</string>
+    <string name="tts_starting">Leyendo en voz alta desde la página %1$d</string>
+    <string name="tts_unavailable">La lectura en voz alta no está disponible. Revisa el motor de texto a voz en los ajustes de Android.</string>
 </resources>
